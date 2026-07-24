@@ -63,6 +63,7 @@
   let currentRows = [];
   let currentEntityOptions = [];
   let currentTableRows = [];
+  let chartResizeTimer = null;
 
   function toThaiYear(year) {
     return year + 543;
@@ -452,6 +453,14 @@
     return null;
   }
 
+  function xTickIndexes(periodTicks, container) {
+    const renderedWidth = Math.max(1, container.clientWidth || 920);
+    const maxLabels = Math.max(2, Math.min(8, Math.floor(renderedWidth / 102)));
+    const tickCount = Math.min(periodTicks.length, maxLabels);
+    if (tickCount <= 1) return new Set([0]);
+    return new Set(Array.from({ length: tickCount }, (_, index) => Math.round((index * (periodTicks.length - 1)) / (tickCount - 1))));
+  }
+
   function findCurrentRow(selection) {
     if (!selection) return null;
     return filteredRows(currentRows).find((row) => row.entityId === selection.entityId && row.periodKey === selection.periodKey) || null;
@@ -535,7 +544,7 @@
     const x = (sort) => pad.left + (xMax === xMin ? plotW / 2 : ((sort - xMin) / (xMax - xMin)) * plotW);
     const y = (value) => pad.top + (1 - (value - yMin) / (yMax - yMin)) * plotH;
     const periodTicks = series[0].points;
-    const tickStep = Math.max(1, Math.ceil(periodTicks.length / 8));
+    const xTickIndexSet = xTickIndexes(periodTicks, container);
     const yTicks = Array.from({ length: 5 }, (_, index) => yMin + ((yMax - yMin) * index) / 4);
 
     const grid = yTicks
@@ -543,7 +552,7 @@
         <text x="${pad.left - 8}" y="${y(tick) + 4}" text-anchor="end">${options.percent ? nf0.format(tick) + "%" : formatCompact(tick)}</text>`)
       .join("");
     const xTicks = periodTicks
-      .filter((_, index) => index % tickStep === 0 || index === periodTicks.length - 1)
+      .filter((_, index) => xTickIndexSet.has(index))
       .map((point) => `<text x="${x(point.periodSort)}" y="${height - 28}" text-anchor="middle">${escapeHtml(point.periodLabel)}</text>`)
       .join("");
     const zeroLine = options.percent && yMin < 0 && yMax > 0 ? `<line class="zero-line" x1="${pad.left}" x2="${width - pad.right}" y1="${y(0)}" y2="${y(0)}"></line>` : "";
@@ -806,6 +815,12 @@
       render();
     });
     els.downloadCsvBtn.addEventListener("click", downloadCurrentCsv);
+    window.addEventListener("resize", () => {
+      window.clearTimeout(chartResizeTimer);
+      chartResizeTimer = window.setTimeout(() => {
+        if (currentRows.length) renderCharts(currentRows);
+      }, 120);
+    });
   }
 
   function render() {
