@@ -203,15 +203,18 @@ h2 {
 
 .segmented {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border: 1px solid var(--line);
   border-radius: 6px;
   overflow: hidden;
 }
 
 .segmented button {
+  min-width: 0;
   min-height: 38px;
+  padding: 0 6px;
   border: 0;
+  white-space: nowrap;
   border-radius: 0;
   background: #fff;
 }
@@ -529,7 +532,7 @@ td {
 
 @media (max-width: 720px) {
   .shell {
-    width: min(100% - 20px, 720px);
+    width: min(720px, calc(100% - 20px));
     padding-top: 14px;
   }
 

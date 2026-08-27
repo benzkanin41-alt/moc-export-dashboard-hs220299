@@ -553,7 +553,12 @@
       .join("");
     const xTicks = periodTicks
       .filter((_, index) => xTickIndexSet.has(index))
-      .map((point) => `<text x="${x(point.periodSort)}" y="${height - 28}" text-anchor="middle">${escapeHtml(point.periodLabel)}</text>`)
+      .map((point) => {
+        const isFirst = point.periodSort === xMin;
+        const isLast = point.periodSort === xMax;
+        const anchor = isFirst ? "start" : isLast ? "end" : "middle";
+        return `<text x="${x(point.periodSort)}" y="${height - 28}" text-anchor="${anchor}">${escapeHtml(point.periodLabel)}</text>`;
+      })
       .join("");
     const zeroLine = options.percent && yMin < 0 && yMax > 0 ? `<line class="zero-line" x1="${pad.left}" x2="${width - pad.right}" y1="${y(0)}" y2="${y(0)}"></line>` : "";
 
