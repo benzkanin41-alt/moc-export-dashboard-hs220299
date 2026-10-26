@@ -719,6 +719,12 @@
   function renderSourceDetails() {
     const meta = DATA.metadata;
     const validation = DATA.validation;
+    const partialPeriods = [];
+    if (meta.latestMonth % 3 !== 0) {
+      partialPeriods.push(`Q${Math.floor((meta.latestMonth - 1) / 3) + 1} ${toThaiYear(meta.latestYear)}`);
+    }
+    if (meta.latestMonth < 12) partialPeriods.push(`ปี ${toThaiYear(meta.latestYear)}`);
+    const partialNote = partialPeriods.length ? `${partialPeriods.join(" และ")} ยังไม่ครบงวด` : "ครบทุกงวด";
     const sourceItems = [
       ["Source", meta.source],
       ["Endpoint", meta.endpoint],
@@ -727,7 +733,7 @@
       ["HS Code", `${meta.hsCode} | version ${meta.hsVersion}`],
       ["Rows", `${validation.countryRows} country-month rows`],
       ["Reconciliation", `max value diff ${formatNumber(validation.maxAbsValueDiff, 0)} | max quantity diff ${formatNumber(validation.maxAbsQuantityDiff, 0)}`],
-      ["Current partials", `Q${Math.floor((meta.latestMonth - 1) / 3) + 1} ${toThaiYear(meta.latestYear)} และปี ${toThaiYear(meta.latestYear)} ยังไม่ครบปี`],
+      ["Current partials", partialNote],
     ];
     els.sourceDetails.innerHTML = sourceItems
       .map((item) => `<div class="source-item"><span>${escapeHtml(item[0])}</span><strong>${escapeHtml(item[1])}</strong></div>`)
