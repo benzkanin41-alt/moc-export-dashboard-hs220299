@@ -8,8 +8,8 @@
     "endpoint": "https://tradereport.moc.go.th/stat/reporthscodeexport01/result",
     "source": "Thailand's Trade Statistic, Ministry of Commerce",
     "sourceNote": "ข้อมูลล่าสุดตามหน้า MOC reporthscodeexport01",
-    "appBundleId": "4c12b849af836521597688d6398bd9e7",
-    "fetchedAtUtc": "2026-11-27T04:40:10+00:00",
+    "appBundleId": "934fdf07b5040684cf6b4ef2c6ef76b3",
+    "fetchedAtUtc": "2026-12-25T04:14:52+00:00",
     "startPeriod": "2021-01",
     "latestPeriod": "2026-10",
     "latestYear": 2026,
@@ -94496,8 +94496,8 @@
       "countryName": "เมียนมา",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 288207690.0,
-      "quantity": 5526653.0
+      "value": 288254330.0,
+      "quantity": 5527569.0
     },
     {
       "period": "2026-02",
@@ -94561,8 +94561,8 @@
       "countryName": "มาเลเซีย",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 79229564.0,
-      "quantity": 2464556.0
+      "value": 79182924.0,
+      "quantity": 2463640.0
     },
     {
       "period": "2026-02",
@@ -95770,7 +95770,7 @@
       "countryName": "ฟิลิปปินส์",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 200263271.0,
+      "value": 200263272.0,
       "quantity": 6508033.0
     },
     {
@@ -97395,7 +97395,7 @@
       "countryName": "แคนาดา",
       "continentId": "1C",
       "continentName": "ทวีปอเมริกาเหนือ",
-      "value": 11045608.0,
+      "value": 10887109.0,
       "quantity": 332299.0
     },
     {
@@ -97499,7 +97499,7 @@
       "countryName": "ไต้หวัน",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 8338206.0,
+      "value": 8332499.0,
       "quantity": 232143.0
     },
     {
@@ -97850,8 +97850,8 @@
       "countryName": "นอร์เวย์",
       "continentId": "1B",
       "continentName": "ทวีปยุโรป",
-      "value": 429570.0,
-      "quantity": 14197.0
+      "value": 416411.0,
+      "quantity": 13981.0
     },
     {
       "period": "2026-04",
@@ -98656,8 +98656,8 @@
       "countryName": "สปป. ลาว",
       "continentId": "1A",
       "continentName": "ทวีปเอเชีย",
-      "value": 379058610.0,
-      "quantity": 14924590.0
+      "value": 379100770.0,
+      "quantity": 14924740.0
     },
     {
       "period": "2026-05",
@@ -99301,19 +99301,6 @@
       "year": 2026,
       "month": 5,
       "quarter": 2,
-      "countryId": "356",
-      "countryCode": "CH",
-      "countryName": "สวิตเซอร์แลนด์",
-      "continentId": "1B",
-      "continentName": "ทวีปยุโรป",
-      "value": 1182531.0,
-      "quantity": 38997.0
-    },
-    {
-      "period": "2026-05",
-      "year": 2026,
-      "month": 5,
-      "quarter": 2,
       "countryId": "307",
       "countryCode": "MN",
       "countryName": "มองโกเลีย",
@@ -99347,6 +99334,19 @@
       "continentName": "ทวีปอเมริกาเหนือ",
       "value": 0.0,
       "quantity": 0.0
+    },
+    {
+      "period": "2026-05",
+      "year": 2026,
+      "month": 5,
+      "quarter": 2,
+      "countryId": "356",
+      "countryCode": "CH",
+      "countryName": "สวิตเซอร์แลนด์",
+      "continentId": "1B",
+      "continentName": "ทวีปยุโรป",
+      "value": 400701.0,
+      "quantity": 13293.0
     },
     {
       "period": "2026-05",
@@ -100874,19 +100874,6 @@
       "year": 2026,
       "month": 6,
       "quarter": 2,
-      "countryId": "356",
-      "countryCode": "CH",
-      "countryName": "สวิตเซอร์แลนด์",
-      "continentId": "1B",
-      "continentName": "ทวีปยุโรป",
-      "value": 2564100.0,
-      "quantity": 72993.0
-    },
-    {
-      "period": "2026-06",
-      "year": 2026,
-      "month": 6,
-      "quarter": 2,
       "countryId": "291",
       "countryCode": "JO",
       "countryName": "จอร์แดน",
@@ -100907,6 +100894,19 @@
       "continentName": "ทวีปอเมริกาเหนือ",
       "value": 2625532.0,
       "quantity": 70296.0
+    },
+    {
+      "period": "2026-06",
+      "year": 2026,
+      "month": 6,
+      "quarter": 2,
+      "countryId": "356",
+      "countryCode": "CH",
+      "countryName": "สวิตเซอร์แลนด์",
+      "continentId": "1B",
+      "continentName": "ทวีปยุโรป",
+      "value": 2564100.0,
+      "quantity": 72993.0
     },
     {
       "period": "2026-06",
@@ -102512,19 +102512,6 @@
       "year": 2026,
       "month": 7,
       "quarter": 3,
-      "countryId": "356",
-      "countryCode": "CH",
-      "countryName": "สวิตเซอร์แลนด์",
-      "continentId": "1B",
-      "continentName": "ทวีปยุโรป",
-      "value": 1985356.0,
-      "quantity": 64865.0
-    },
-    {
-      "period": "2026-07",
-      "year": 2026,
-      "month": 7,
-      "quarter": 3,
       "countryId": "412",
       "countryCode": "EC",
       "countryName": "เอกวาดอร์",
@@ -102532,6 +102519,19 @@
       "continentName": "ทวีปอเมริกาใต้",
       "value": 1492366.0,
       "quantity": 36196.0
+    },
+    {
+      "period": "2026-07",
+      "year": 2026,
+      "month": 7,
+      "quarter": 3,
+      "countryId": "356",
+      "countryCode": "CH",
+      "countryName": "สวิตเซอร์แลนด์",
+      "continentId": "1B",
+      "continentName": "ทวีปยุโรป",
+      "value": 1985356.0,
+      "quantity": 64865.0
     },
     {
       "period": "2026-07",
@@ -105996,19 +105996,6 @@
       "year": 2026,
       "month": 9,
       "quarter": 3,
-      "countryId": "356",
-      "countryCode": "CH",
-      "countryName": "สวิตเซอร์แลนด์",
-      "continentId": "1B",
-      "continentName": "ทวีปยุโรป",
-      "value": 534600.0,
-      "quantity": 12756.0
-    },
-    {
-      "period": "2026-09",
-      "year": 2026,
-      "month": 9,
-      "quarter": 3,
       "countryId": "291",
       "countryCode": "JO",
       "countryName": "จอร์แดน",
@@ -106016,6 +106003,19 @@
       "continentName": "ทวีปเอเชีย",
       "value": 2074966.0,
       "quantity": 61283.0
+    },
+    {
+      "period": "2026-09",
+      "year": 2026,
+      "month": 9,
+      "quarter": 3,
+      "countryId": "356",
+      "countryCode": "CH",
+      "countryName": "สวิตเซอร์แลนด์",
+      "continentId": "1B",
+      "continentName": "ทวีปยุโรป",
+      "value": 534600.0,
+      "quantity": 12756.0
     },
     {
       "period": "2026-09",
@@ -107738,19 +107738,6 @@
       "year": 2026,
       "month": 10,
       "quarter": 4,
-      "countryId": "356",
-      "countryCode": "CH",
-      "countryName": "สวิตเซอร์แลนด์",
-      "continentId": "1B",
-      "continentName": "ทวีปยุโรป",
-      "value": 2974765.0,
-      "quantity": 94467.0
-    },
-    {
-      "period": "2026-10",
-      "year": 2026,
-      "month": 10,
-      "quarter": 4,
       "countryId": "293",
       "countryCode": "LB",
       "countryName": "เลบานอน",
@@ -107771,6 +107758,19 @@
       "continentName": "ทวีปแอฟริกา",
       "value": 0.0,
       "quantity": 0.0
+    },
+    {
+      "period": "2026-10",
+      "year": 2026,
+      "month": 10,
+      "quarter": 4,
+      "countryId": "356",
+      "countryCode": "CH",
+      "countryName": "สวิตเซอร์แลนด์",
+      "continentId": "1B",
+      "continentName": "ทวีปยุโรป",
+      "value": 2974765.0,
+      "quantity": 94467.0
     },
     {
       "period": "2026-10",
@@ -109504,9 +109504,9 @@
       "year": 2026,
       "month": 3,
       "quarter": 1,
-      "value": 2220430960.0,
+      "value": 2220430961.0,
       "quantity": 69177832.0,
-      "ytdValue": 5447973855.0,
+      "ytdValue": 5447973856.0,
       "ytdQuantity": 157812184.0
     },
     {
@@ -109514,20 +109514,20 @@
       "year": 2026,
       "month": 4,
       "quarter": 2,
-      "value": 1984792928.0,
-      "quantity": 52787493.0,
-      "ytdValue": 7432766783.0,
-      "ytdQuantity": 210599677.0
+      "value": 1984615563.0,
+      "quantity": 52787277.0,
+      "ytdValue": 7432589419.0,
+      "ytdQuantity": 210599461.0
     },
     {
       "period": "2026-05",
       "year": 2026,
       "month": 5,
       "quarter": 2,
-      "value": 1915007579.0,
-      "quantity": 54499995.0,
-      "ytdValue": 9347774362.0,
-      "ytdQuantity": 265099672.0
+      "value": 1914267909.0,
+      "quantity": 54474441.0,
+      "ytdValue": 9346857328.0,
+      "ytdQuantity": 265073902.0
     },
     {
       "period": "2026-06",
@@ -109536,8 +109536,8 @@
       "quarter": 2,
       "value": 2071601865.0,
       "quantity": 55406208.0,
-      "ytdValue": 11419376227.0,
-      "ytdQuantity": 320505880.0
+      "ytdValue": 11418459193.0,
+      "ytdQuantity": 320480110.0
     },
     {
       "period": "2026-07",
@@ -109546,8 +109546,8 @@
       "quarter": 3,
       "value": 1975362944.0,
       "quantity": 53975239.0,
-      "ytdValue": 13394739171.0,
-      "ytdQuantity": 374481119.0
+      "ytdValue": 13393822137.0,
+      "ytdQuantity": 374455349.0
     },
     {
       "period": "2026-08",
@@ -109556,8 +109556,8 @@
       "quarter": 3,
       "value": 2080765905.0,
       "quantity": 55835953.0,
-      "ytdValue": 15475505076.0,
-      "ytdQuantity": 430317072.0
+      "ytdValue": 15474588042.0,
+      "ytdQuantity": 430291302.0
     },
     {
       "period": "2026-09",
@@ -109566,8 +109566,8 @@
       "quarter": 3,
       "value": 2045011691.0,
       "quantity": 78815280.0,
-      "ytdValue": 17520516767.0,
-      "ytdQuantity": 509132352.0
+      "ytdValue": 17519599733.0,
+      "ytdQuantity": 509106582.0
     },
     {
       "period": "2026-10",
@@ -109576,8 +109576,8 @@
       "quarter": 4,
       "value": 1910147182.0,
       "quantity": 55665915.0,
-      "ytdValue": 19430663949.0,
-      "ytdQuantity": 564798267.0
+      "ytdValue": 19429746915.0,
+      "ytdQuantity": 564772497.0
     }
   ],
   "validation": {
